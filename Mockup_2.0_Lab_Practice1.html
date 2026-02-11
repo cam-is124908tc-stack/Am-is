@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BeAdvices</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #f3f6f9;
+      color: #0b2a4a;
+    }
+    .navigation-bar {
+      background: #0b2a4a;
+      color: #fff;
+      padding: 15px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    .logo span {
+      color: #f2c200;
+    }
+
+    .nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .nav a:hover {
+      color: #f2c200;
+    }
+
+    .main {
+      background:
+        linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.85)),
+        url("SaveClip.App_66001384_186689872338333_8896212916345021136_n.jpg");
+      background-size: cover;
+      background-position: center;
+      padding: 100px 80px;
+      display: flex;
+      align-items: center;
+      min-height: 520px;
+    }
+
+    .main-content {
+      max-width: 600px;
+    }
+
+    .main h1 {
+      font-size: 42px;
+      line-height: 1.2;
+      margin-bottom: 15px;
+    }
+
+    .yellow {
+      color: #f2c200;
+    }
+
+    .main p {
+      color: #6b7c93;
+      margin-bottom: 25px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 15px;
+    }
+
+    .btn {
+      padding: 12px 20px;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 13px;
+    }
+
+    .btn.primary {
+      background: #0b2a4a;
+      color: #fff;
+    }
+
+    .btn.secondary {
+      background: #fff;
+      color: #0b2a4a;
+      border: 2px solid #0b2a4a;
+    }
+
+    .btn:hover {
+      opacity: 0.9;
+    }
+
+    .cards {
+      margin: -80px auto 40px;
+      max-width: 1100px;
+      padding: 0 40px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: #1f466b;
+      color: #fff;
+      padding: 25px;
+      border-radius: 8px;
+    }
+
+    .card h3 {
+      color: #f2c200;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      font-size: 13px;
+      color: #dbe4ef;
+    }
+
+    .about {
+      background: white;
+      padding: 80px;
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .about h1 {
+      font-size: 28px;
+    }
+
+    .about p {
+      color: #6b7c93;
+      line-height: 1.7;
+    }
+
+    .about img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    @media (max-width: 900px) {
+      .main {
+        text-align: center;
+        padding: 80px 30px;
+      }
+
+      .buttons {
+        justify-content: center;
+      }
+
+      .cards {
+        grid-template-columns: 1fr;
+        margin-top: 20px;
+      }
+
+      .about {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="navigation-bar">
+  <div class="logo">BE<span>ADVICES</span></div>
+  <nav class="nav">
+    <ul>
+      <li><a href="#">HOME</a></li>
+      <li><a href="#">ABOUT</a></li>
+      <li><a href="#">SERVICES</a></li>
+      <li><a href="#">PORTFOLIO</a></li>
+      <li><a href="#">NEWS</a></li>
+      <li><a href="#">CONTACT</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="main">
+  <div class="main-content">
+    <h1>
+      THE <span class="yellow">EXPERT</span> GROWER<br>
+      FINANCIAL ADVICE
+    </h1>
+    <p>Lorem ipsum dolor sit amet, ligula magna at etiam aliquet venenatis.</p>
+
+    <div class="buttons">
+      <button class="btn primary">GET STARTED NOW</button>
+      <button class="btn secondary">LEARN MORE</button>
+    </div>
+  </div>
+</section>
+
+<section class="cards">
+  <div class="card">
+    <h3>We Innovate</h3>
+    <p>We believe that specialization is the key element to success.</p>
+  </div>
+
+  <div class="card">
+    <h3>Performance</h3>
+    <p>We believe that specialization is the key element to success.</p>
+  </div>
+
+  <div class="card">
+    <h3>A Full Service</h3>
+    <p>We believe that specialization is the key element to success.</p>
+  </div>
+</section>
+
+<section class="about">
+  <div>
+    <h1>We have 15 years experience &</h1>
+    <h1>Provide best solution for</h1>
+    <h1>grow your bussines</h1>
+
+    <p>
+      Lorem ipsum dolor sit amet, justo nunc orci donec sagittis metus dapibus.
+      Lorem ipsum dolor sit amet, justo nunc orci donec sagittis metus dapibus.
+      Lorem ipsum dolor sit amet, justo nunc orci donec sagittis metus dapibus.
+      Lorem ipsum dolor sit amet, justo nunc orci donec sagittis metus dapibus.
+      Lorem ipsum dolor sit amet, justo nunc orci donec sagittis metus dapibus.
+      Lorem ipsum dolor sit amet, justo nunc orci donec sagittis metus dapibus.
+      Lorem ipsum dolor sit amet, justo nunc orci donec sagittis metus dapibus.
+      Lorem ipsum dolor sit amet, justo nunc orci donec sagittis metus dapibus.
+      Lorem ipsum dolor sit amet, justo nunc orci donec sagittis metus dapibus.
+      Lorem ipsum dolor sit amet, justo nunc orci donec sagittis metus dapibus.
+      Lorem ipsum dolor sit amet, justo nunc orci donec sagittis metus dapibus.
+      Lorem ipsum dolor sit amet, justo nunc orci donec sagittis metus dapibus.
+      Lorem ipsum dolor sit amet, justo nunc orci donec sagittis metus dapibus.
+      Lorem ipsum dolor sit amet, justo nunc orci donec sagittis metus dapibus.
+      Lorem ipsum dolor sit amet, justo nunc orci donec sagittis metus dapibus.
+      Lorem ipsum dolor sit amet, justo nunc orci donec sagittis metus dapibus.
+      Lorem ipsum dolor sit amet, justo nunc orci donec sagittis metus dapibus.
+      Lorem ipsum dolor sit amet, justo nunc orci donec sagittis metus dapibus.
+      Lorem ipsum dolor sit amet, justo nunc orci donec sagittis metus dapibus.
+      Lorem ipsum dolor sit amet, justo nunc orci donec sagittis metus dapibus.
+      Lorem ipsum dolor sit amet, justo nunc orci donec sagittis metus dapibus.
+      Lorem ipsum dolor sit amet, justo nunc orci donec sagittis metus dapibus.
+      Lorem ipsum dolor sit amet, justo nunc orci donec sagittis metus dapibus.
+      Lorem ipsum dolor sit amet, justo nunc orci donec sagittis metus dapibus.
+      Lorem ipsum dolor sit amet, justo nunc orci donec sagittis metus dapibus.
+      Lorem ipsum dolor sit amet, justo nunc orci donec sagittis metus dapibus.
+      Lorem ipsum dolor sit amet, justo nunc orci donec sagittis metus dapibus.
+      Lorem ipsum dolor sit amet, justo nunc orci donec sagittis metus dapibus.
+      Lorem ipsum dolor sit amet, justo nunc orci donec sagittis metus dapibus.
+      Lorem ipsum dolor sit amet, justo nunc orci donec sagittis metus dapibus.
+      Lorem ipsum dolor sit amet, justo nunc orci donec sagittis metus dapibus.
+      Lorem ipsum dolor sit amet, justo nunc orci donec sagittis metus dapibus.
+      Lorem ipsum dolor sit amet, justo nunc orci donec sagittis metus dapibus.
+      Lorem ipsum dolor sit amet, justo nunc orci donec sagittis metus dapibus.
+      Lorem ipsum dolor sit amet, justo nunc orci donec sagittis metus dapibus.
+      Lorem ipsum dolor sit amet, justo nunc orci donec sagittis metus dapibus.
+
+    </p>
+  </div>
+
+  <div>
+    <img src="gratisography-augmented-reality-800x525.jpg" alt="Business Woman">
+  </div>
+</section>
+
+</body>
+</html>
